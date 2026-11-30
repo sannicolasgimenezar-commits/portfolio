@@ -48,7 +48,10 @@ export default function App() {
                   <ul className="etiquetas">
                     {p.tecnologias.map((t) => <li key={t}>{t}</li>)}
                   </ul>
-                  <a href={p.codigo}>Ver el código</a>
+                  <p className="enlaces">
+                    {p.sitio && <a href={p.sitio}>Ver el sitio</a>}
+                    <a href={p.codigo}>Ver el código</a>
+                  </p>
                 </div>
               </article>
             ))}

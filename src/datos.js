@@ -11,6 +11,14 @@ export const perfil = {
 
 export const proyectos = [
   {
+    nombre: 'Hijuela Siete',
+    descripcion:
+      'Landing de práctica para una bodega ficticia: catálogo con filtro y formulario de reserva con validación y pruebas.',
+    tecnologias: ['React', 'Vite', 'CSS', 'Vitest'],
+    sitio: 'https://sannicolasgimenezar-commits.github.io/hijuela-siete/',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/hijuela-siete',
+  },
+  {
     nombre: 'Este portfolio',
     descripcion: 'Sitio responsive de una sola página, con el contenido separado de los componentes.',
     tecnologias: ['React', 'Vite', 'CSS'],

@@ -47,4 +47,5 @@ input, textarea { font: inherit; padding: 10px 12px; border: 1px solid var(--roc
 form .boton { justify-self: start; margin-top: 12px; }
 .ayuda { overflow-wrap: anywhere; }
 footer { display: flex; gap: 20px; padding-block: 32px; border-top: 1px solid var(--roca); }
+.enlaces { display: flex; gap: 24px; }
 @media (max-width: 620px) { .proyecto, .filas > div { grid-template-columns: 1fr; } }
