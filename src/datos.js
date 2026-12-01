@@ -11,6 +11,14 @@ export const perfil = {
 
 export const proyectos = [
   {
+    nombre: 'Sobremesa',
+    descripcion:
+      'Demo de gestión para cafés y bares: salón, comandas, cocina, caja con arqueo, stock por receta y modo sin Internet simulado. Datos ficticios.',
+    tecnologias: ['React', 'TypeScript', 'Vite', 'Vitest'],
+    sitio: 'https://sannicolasgimenezar-commits.github.io/sobremesa/',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/sobremesa',
+  },
+  {
     nombre: 'Hijuela Siete',
     descripcion:
       'Sitio de práctica para una bodega ficticia en tres idiomas: vinos, menú animado con el scroll, reservas con validación y pruebas.',
