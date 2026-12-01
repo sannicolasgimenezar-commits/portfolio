@@ -1,4 +1,4 @@
-import { perfil, proyectos, habilidades, trayectoria } from './datos.js'
+import { perfil, proyectos, catalogo, habilidades, trayectoria } from './datos.js'
 import Contacto from './Contacto.jsx'
 
 // Perfil de cordillera dibujado a mano para este sitio
@@ -39,7 +39,7 @@ export default function App() {
 
         <section id="proyectos" className="bloque oscuro">
           <div className="ancho">
-            <h2>Proyectos</h2>
+            <h2>Proyectos destacados</h2>
             {proyectos.map((p) => (
               <article className="proyecto" key={p.nombre}>
                 <h3>{p.nombre}</h3>
@@ -54,6 +54,29 @@ export default function App() {
                   </p>
                 </div>
               </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="bloque" aria-labelledby="titulo-catalogo">
+          <div className="ancho">
+            <h2 id="titulo-catalogo">Más proyectos</h2>
+            {catalogo.map((grupo) => (
+              <div className="grupo" key={grupo.nombre}>
+                <h3><a href={grupo.codigo}>{grupo.nombre}</a></h3>
+                <ul>
+                  {grupo.proyectos.map((p) => (
+                    <li key={p.nombre}>
+                      <strong>{p.nombre}</strong>
+                      <p>{p.descripcion}</p>
+                      <p className="enlaces">
+                        {p.sitio && <a href={p.sitio} aria-label={`Probar ${p.nombre}`}>Probar</a>}
+                        <a href={p.codigo} aria-label={`Código de ${p.nombre}`}>Código</a>
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </section>
@@ -92,6 +115,7 @@ export default function App() {
       <footer className="ancho">
         <a href={perfil.linkedin}>LinkedIn</a>
         <a href={perfil.github}>GitHub</a>
+        <a href={`${perfil.github}/portfolio`}>Código de este sitio</a>
       </footer>
     </>
   )

@@ -1,4 +1,4 @@
-// Todo el contenido del sitio vive acá. Para sumar un proyecto, agregá un objeto a "proyectos".
+// Todo el contenido del sitio vive acá. Los destacados van en "proyectos" y el resto en "catalogo".
 export const perfil = {
   nombre: 'Santiago Giménez',
   rol: 'Desarrollador web Full Stack en formación continua, desde Mendoza.',
@@ -27,10 +27,73 @@ export const proyectos = [
     codigo: 'https://github.com/sannicolasgimenezar-commits/hijuela-siete',
   },
   {
-    nombre: 'Este portfolio',
-    descripcion: 'Sitio responsive de una sola página, con el contenido separado de los componentes.',
-    tecnologias: ['React', 'Vite', 'CSS'],
-    codigo: 'https://github.com/sannicolasgimenezar-commits/portfolio',
+    nombre: 'Inventario',
+    descripcion:
+      'Aplicación full stack: API en Django e interfaz en React. El stock se calcula desde el historial de movimientos y nunca queda negativo.',
+    tecnologias: ['Django', 'React', 'SQL', 'Playwright'],
+    codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inventario',
+  },
+  {
+    nombre: 'Panel de ventas',
+    descripcion: 'Indicadores con filtros, comparación contra el período anterior y gráficos SVG propios. Datos ficticios.',
+    tecnologias: ['React', 'Vite', 'Vitest'],
+    sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/10-panel-de-ventas/',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/10-panel-de-ventas',
+  },
+  {
+    nombre: 'Conciliador bancario',
+    descripcion: 'Cruza el extracto del banco con los libros, con tolerancia de fechas e importes exactos, y muestra lo que no coincide.',
+    tecnologias: ['Python', 'pytest'],
+    codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/conciliador',
+  },
+]
+
+// Los proyectos más chicos, agrupados por repositorio.
+export const catalogo = [
+  {
+    nombre: 'JavaScript sin framework',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web',
+    proyectos: [
+      { nombre: 'Cumbre Baja', descripcion: 'Landing de trekking con perfil de altura y cotizador.', codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web/tree/main/01-landing-trekking', sitio: 'https://sannicolasgimenezar-commits.github.io/javascript-web/01-landing-trekking/' },
+      { nombre: 'Control de gastos', descripcion: 'Gastos por categoría, con importación y exportación CSV.', codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web/tree/main/02-control-de-gastos', sitio: 'https://sannicolasgimenezar-commits.github.io/javascript-web/02-control-de-gastos/' },
+      { nombre: 'Tablero Kanban', descripcion: 'Arrastrar o usar el teclado, con deshacer y rehacer.', codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web/tree/main/03-tablero-kanban', sitio: 'https://sannicolasgimenezar-commits.github.io/javascript-web/03-tablero-kanban/' },
+      { nombre: 'Memoria cuyana', descripcion: 'Juego de memoria con reparto reproducible.', codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web/tree/main/04-juego-de-memoria', sitio: 'https://sannicolasgimenezar-commits.github.io/javascript-web/04-juego-de-memoria/' },
+      { nombre: 'Conversor CSV y JSON', descripcion: 'Detecta el separador y explica los errores.', codigo: 'https://github.com/sannicolasgimenezar-commits/javascript-web/tree/main/05-conversor-de-datos', sitio: 'https://sannicolasgimenezar-commits.github.io/javascript-web/05-conversor-de-datos/' },
+    ],
+  },
+  {
+    nombre: 'Aplicaciones en React',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps',
+    proyectos: [
+      { nombre: 'Turnos de barbería', descripcion: 'Horarios libres sin superposiciones.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/06-reserva-de-turnos', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/06-reserva-de-turnos/' },
+      { nombre: 'Tienda regional', descripcion: 'Filtros compartibles y carrito con control de stock.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/07-tienda-online', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/07-tienda-online/' },
+      { nombre: 'Un día más', descripcion: 'Hábitos con rachas y calendario.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/08-habitos', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/08-habitos/' },
+      { nombre: 'Editor Markdown', descripcion: 'Analizador propio, protegido contra inyección de código.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/09-editor-markdown', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/09-editor-markdown/' },
+      { nombre: 'Panel de ventas', descripcion: 'Comparación entre períodos con gráficos SVG.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/10-panel-de-ventas', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/10-panel-de-ventas/' },
+      { nombre: 'Repaso', descripcion: 'Tarjetas de estudio con repetición espaciada.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/11-tarjetas-de-estudio', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/11-tarjetas-de-estudio/' },
+    ],
+  },
+  {
+    nombre: 'Herramientas en Python',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas',
+    proyectos: [
+      { nombre: 'Organizador de archivos', descripcion: 'Ordena carpetas, simula antes y permite deshacer.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/organizador' },
+      { nombre: 'Analizador de registros', descripcion: 'Resume accesos de Apache y Nginx.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/analizador_logs' },
+      { nombre: 'Conciliador bancario', descripcion: 'Cruza extracto y libros con importes exactos.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/conciliador' },
+      { nombre: 'Cuentas claras', descripcion: 'Reparte gastos y dice quién le paga a quién.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/cuentas_claras' },
+      { nombre: 'Generador de blogs', descripcion: 'Convierte archivos de texto en páginas HTML.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/sitio_estatico' },
+    ],
+  },
+  {
+    nombre: 'Django y SQL',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql',
+    proyectos: [
+      { nombre: 'Biblioteca', descripcion: 'API de préstamos con reglas garantizadas en la base.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/biblioteca' },
+      { nombre: 'Inscripciones', descripcion: 'Cupos y lista de espera probados bajo concurrencia.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inscripciones' },
+      { nombre: 'Inventario', descripcion: 'Django y React, con historial de movimientos.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inventario' },
+      { nombre: 'Acortador de enlaces', descripcion: 'Estadísticas diarias sin guardar datos de visitantes.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/enlaces' },
+      { nombre: 'Consultas SQL', descripcion: 'CTE, funciones de ventana y análisis de cohortes.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/consultas_sql' },
+    ],
   },
 ]
 

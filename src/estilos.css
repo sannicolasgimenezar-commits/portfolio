@@ -46,6 +46,10 @@ label { font-weight: 600; margin-top: 8px; }
 input, textarea { font: inherit; padding: 10px 12px; border: 1px solid var(--roca); border-radius: 4px; background: #fff; color: inherit; width: 100%; }
 form .boton { justify-self: start; margin-top: 12px; }
 .ayuda { overflow-wrap: anywhere; }
-footer { display: flex; gap: 20px; padding-block: 32px; border-top: 1px solid var(--roca); }
+.grupo { border-top: 1px solid var(--roca); padding-block: 24px; }
+.grupo ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 24px 32px; list-style: none; margin-top: 18px; }
+.grupo li { display: flex; flex-direction: column; gap: 4px; }
+.grupo li .enlaces { margin-top: auto; }
+footer { display: flex; flex-wrap: wrap; gap: 20px; padding-block: 32px; border-top: 1px solid var(--roca); }
 .enlaces { display: flex; gap: 24px; }
 @media (max-width: 620px) { .proyecto, .filas > div { grid-template-columns: 1fr; } }

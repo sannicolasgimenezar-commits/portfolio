@@ -3,7 +3,7 @@
 Sitio personal de una sola página hecho con React y Vite.
 
 ## Qué incluye
-- Presentación, proyectos, habilidades, trayectoria y contacto
+- Presentación, proyectos destacados, catálogo por repositorio, habilidades, trayectoria y contacto
 - Diseño responsive y navegación con teclado
 - Contenido centralizado en `src/datos.js`
 - Contacto mediante el programa de correo del visitante (sin servidor)
