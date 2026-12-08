@@ -71,6 +71,8 @@ export const catalogo = [
       { nombre: 'Editor Markdown', descripcion: 'Analizador propio, protegido contra inyección de código.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/09-editor-markdown', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/09-editor-markdown/' },
       { nombre: 'Panel de ventas', descripcion: 'Comparación entre períodos con gráficos SVG.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/10-panel-de-ventas', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/10-panel-de-ventas/' },
       { nombre: 'Repaso', descripcion: 'Tarjetas de estudio con repetición espaciada.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/11-tarjetas-de-estudio', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/11-tarjetas-de-estudio/' },
+      { nombre: 'Independencia financiera', descripcion: 'Simulación Monte Carlo reproducible con gráfico de escenarios.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/12-independencia-financiera', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/12-independencia-financiera/' },
+      { nombre: 'Marcadores', descripcion: 'Importa el archivo de Chrome o Firefox con un analizador propio.', codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/13-marcadores', sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/13-marcadores/' },
     ],
   },
   {
@@ -82,6 +84,7 @@ export const catalogo = [
       { nombre: 'Conciliador bancario', descripcion: 'Cruza extracto y libros con importes exactos.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/conciliador' },
       { nombre: 'Cuentas claras', descripcion: 'Reparte gastos y dice quién le paga a quién.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/cuentas_claras' },
       { nombre: 'Generador de blogs', descripcion: 'Convierte archivos de texto en páginas HTML.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/sitio_estatico' },
+      { nombre: 'Registro de horas', descripcion: 'Reportes en SQL con consultas recursivas y reglas en la base.', codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/registro_horas' },
     ],
   },
   {
@@ -93,6 +96,8 @@ export const catalogo = [
       { nombre: 'Inventario', descripcion: 'Django y React, con historial de movimientos.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inventario' },
       { nombre: 'Acortador de enlaces', descripcion: 'Estadísticas diarias sin guardar datos de visitantes.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/enlaces' },
       { nombre: 'Consultas SQL', descripcion: 'CTE, funciones de ventana y análisis de cohortes.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/consultas_sql' },
+      { nombre: 'Monitor de disponibilidad', descripcion: 'Página de estado con defensa contra SSRF.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/monitoreo' },
+      { nombre: 'API estilo Conduit', descripcion: 'Cuentas, artículos y feed con JWT hecho a mano.', codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/conduit' },
     ],
   },
 ]
