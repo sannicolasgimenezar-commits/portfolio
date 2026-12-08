@@ -6,7 +6,7 @@ export const perfil = {
     'Estudio Ingeniería Informática en la Universidad de Mendoza y desarrollo landing pages, interfaces responsive y proyectos propios con frontend y backend.',
   email: 'sannicolasgimenezar@gmail.com',
   github: 'https://github.com/sannicolasgimenezar-commits',
-  linkedin: 'https://www.linkedin.com/in/santiago-gim%C3%A9nez-70a15a2ab/',
+  linkedin: 'https://www.linkedin.com/in/santiagonicolasgimenez/',
 }
 
 export const proyectos = [
