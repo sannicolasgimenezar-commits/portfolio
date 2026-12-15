@@ -34,17 +34,26 @@ export const proyectos = [
     codigo: 'https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inventario',
   },
   {
-    nombre: 'Panel de ventas',
-    descripcion: 'Indicadores con filtros, comparación contra el período anterior y gráficos SVG propios. Datos ficticios.',
-    tecnologias: ['React', 'Vite', 'Vitest'],
-    sitio: 'https://sannicolasgimenezar-commits.github.io/react-apps/10-panel-de-ventas/',
-    codigo: 'https://github.com/sannicolasgimenezar-commits/react-apps/tree/main/10-panel-de-ventas',
+    nombre: 'Libro mayor',
+    descripcion:
+      'API de contabilidad por partida doble: importes en centavos, claves de idempotencia, asientos inmutables y bloqueo ordenado de filas. PostgreSQL lo refuerza con triggers.',
+    tecnologias: ['Django', 'PostgreSQL', 'SQL', 'pytest'],
+    codigo: 'https://github.com/sannicolasgimenezar-commits/libro-mayor',
   },
   {
-    nombre: 'Conciliador bancario',
-    descripcion: 'Cruza el extracto del banco con los libros, con tolerancia de fechas e importes exactos, y muestra lo que no coincide.',
-    tecnologias: ['Python', 'pytest'],
-    codigo: 'https://github.com/sannicolasgimenezar-commits/python-herramientas/tree/main/conciliador',
+    nombre: 'Taller de CV',
+    descripcion:
+      'Editor de currículum con vista previa A4 en vivo, tres plantillas, revisión para sistemas ATS, español e inglés, autoguardado y exportación a PDF.',
+    tecnologias: ['React', 'Vite', 'Vitest', 'Playwright'],
+    sitio: 'https://sannicolasgimenezar-commits.github.io/taller-de-cv/',
+    codigo: 'https://github.com/sannicolasgimenezar-commits/taller-de-cv',
+  },
+  {
+    nombre: 'Rumbo',
+    descripcion:
+      'Seguimiento de envíos full stack: API en Django con máquina de estados y código con dígito verificador, página pública con actualización en vivo y panel de operadores.',
+    tecnologias: ['Django', 'React', 'PostgreSQL', 'Playwright'],
+    codigo: 'https://github.com/sannicolasgimenezar-commits/rastreo-envios',
   },
 ]
 
