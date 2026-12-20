@@ -55,6 +55,13 @@ export const proyectos = [
     tecnologias: ['Django', 'React', 'PostgreSQL', 'Playwright'],
     codigo: 'https://github.com/sannicolasgimenezar-commits/rastreo-envios',
   },
+  {
+    nombre: 'Laboratorio SQL',
+    descripcion:
+      'Diez consultas analíticas en PostgreSQL (ventanas, cohortes, CTE recursivas, Pareto), cada una verificada contra un cálculo independiente en Python.',
+    tecnologias: ['PostgreSQL', 'SQL', 'Python', 'pytest'],
+    codigo: 'https://github.com/sannicolasgimenezar-commits/laboratorio-sql',
+  },
 ]
 
 // Los proyectos más chicos, agrupados por repositorio.
